@@ -13,7 +13,25 @@
     initReviewsSlider();
     initMobileNav();
     initEnquiryModal();
+    initBackToTop();
   });
+
+  function initBackToTop() {
+    var btn = document.getElementById("back-to-top");
+    if (!btn) return;
+
+    window.addEventListener("scroll", function () {
+      if (window.scrollY > 300) {
+        btn.classList.add("is-visible");
+      } else {
+        btn.classList.remove("is-visible");
+      }
+    }, { passive: true });
+
+    btn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
 
   function initScrollReveal() {
     var selectors = [
@@ -21,6 +39,11 @@
       ".split-intro-col",
       ".feature-card",
       ".project-card",
+      ".vision-top-header",
+      ".vision-left",
+      ".vision-center",
+      ".vision-hex-item",
+      ".vision-bottom-bar",
       ".trust-copy",
       ".trust-pillar",
       ".reviews-summary-col",
@@ -34,7 +57,7 @@
 
     targets.forEach(function (el, idx) {
       el.classList.add("reveal");
-      if (el.classList.contains("feature-card") || el.classList.contains("project-card") || el.classList.contains("trust-pillar")) {
+      if (el.classList.contains("feature-card") || el.classList.contains("project-card") || el.classList.contains("trust-pillar") || el.classList.contains("vision-hex-item")) {
         var delayClass = "reveal-delay-" + ((idx % 3) + 1);
         el.classList.add(delayClass);
       }
@@ -259,19 +282,32 @@
     var nav = document.getElementById("primary-navigation");
     if (!toggle || !nav) return;
 
-    toggle.addEventListener("click", function () {
+    function closeNav() {
+      if (nav.classList.contains("is-open")) {
+        nav.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+        document.documentElement.classList.remove("nav-open");
+        document.body.classList.remove("nav-open");
+      }
+    }
+
+    toggle.addEventListener("click", function (event) {
+      event.stopPropagation();
       var isOpen = nav.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", String(isOpen));
+      document.documentElement.classList.toggle("nav-open", isOpen);
+      document.body.classList.toggle("nav-open", isOpen);
     });
 
     var links = nav.querySelectorAll(".nav-link");
     links.forEach(function (link) {
-      link.addEventListener("click", function () {
-        if (nav.classList.contains("is-open")) {
-          nav.classList.remove("is-open");
-          toggle.setAttribute("aria-expanded", "false");
-        }
-      });
+      link.addEventListener("click", closeNav);
+    });
+
+    document.addEventListener("click", function (event) {
+      if (nav.classList.contains("is-open") && !nav.contains(event.target) && !toggle.contains(event.target)) {
+        closeNav();
+      }
     });
   }
 

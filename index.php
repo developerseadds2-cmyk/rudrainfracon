@@ -14,87 +14,19 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <!-- 1. Header -->
-  <header class="site-header" role="banner">
-    <div class="header-top-band">
-      <div class="container header-inner">
-        <a href="index.html" class="brand-lockup" aria-label="Rudra Infracon &amp; Designs Home">
-          <img src="assets/images/Rudra Construction Logo with Swoosh.png" alt="Rudra Infracon &amp; Designs Logo" class="brand-logo">
-          <div class="brand-text">
-            <span class="brand-name">Rudra Infracon &amp; Designs</span>
-            <span class="brand-tagline">WE BUILD RIGHT.</span>
-          </div>
-        </a>
-
-        <div class="header-utilities">
-          <div class="header-contact-group">
-            <a href="tel:+917986865095" class="header-phone">
-              <span class="utility-label">Direct Line</span>
-              <span class="utility-value">7986865095</span>
-            </a>
-            <span class="utility-divider" aria-hidden="true"></span>
-            <a href="tel:+919646186490" class="header-phone">
-              <span class="utility-label">Office</span>
-              <span class="utility-value">9646186490</span>
-            </a>
-          </div>
-          <button type="button" class="btn btn-gold header-cta" data-open-enquiry>
-            Enquire Now &rarr;
-          </button>
-          <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
-            <span class="nav-toggle-bar"></span>
-            <span class="nav-toggle-bar"></span>
-            <span class="nav-toggle-bar"></span>
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <nav class="site-nav" id="primary-navigation" aria-label="Primary Navigation">
-      <div class="container nav-inner">
-        <ul class="nav-list">
-          <li><a href="index.html" class="nav-link is-active" aria-current="page">Home</a></li>
-          <li><a href="#company-intro" class="nav-link">About Us</a></li>
-          <li><a href="#our-approach" class="nav-link">Construction Service</a></li>
-          <li><a href="#recent-work" class="nav-link">Projects</a></li>
-          <li><a href="#why-choose" class="nav-link">Quality &amp; Approach</a></li>
-          <li><a href="#site-footer" class="nav-link">Contact Us</a></li>
-        </ul>
-        <div class="nav-location">
-          <span>Ranjit Avenue, Amritsar</span>
-        </div>
-      </div>
-    </nav>
-  </header>
+<?php include 'includes/header.php'; ?>
 
   <main id="main-content">
     <!-- 2. Hero Slider -->
     <section id="project-showcase" class="hero-slider" aria-label="Featured Architectural Projects">
       <div class="slider-track">
         <article class="slide is-active" data-slide="0">
-          <img src="assets/images/hero-slide-1.jpg" alt="Modern commercial corporate complex constructed by Rudra Infracon &amp; Designs" class="slide-image">
-          <div class="slide-overlay" aria-hidden="true"></div>
-          <div class="container slide-content-wrap">
-            <div class="slide-content">
-              <span class="slide-eyebrow">Commercial &amp; Corporate Architecture</span>
-              <h1 class="slide-title">Engineered Spaces<br>Built for <span class="text-gold">Enduring Value</span></h1>
-              <p class="slide-subtitle">Turnkey structural execution and contemporary facade engineering across Amritsar.</p>
-              <div class="slide-actions">
-                <a href="#recent-work" class="btn btn-gold">Explore Our Projects &rarr;</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="slide" data-slide="1">
-          <img src="assets/images/hero-slide-2.jpg" alt="Luxury contemporary residential development" class="slide-image">
+          <img src="assets/images/SaveClip.App_468780950_18025086050622122_8807578957830869873_n.jpg" alt="Luxury contemporary residential development" class="slide-image">
           <div class="slide-overlay" aria-hidden="true"></div>
           <div class="container slide-content-wrap">
             <div class="slide-content">
               <span class="slide-eyebrow">Residential Landmarks</span>
-              <h2 class="slide-title">Bespoke Residences<br>Crafted with <span class="text-gold">Precision</span></h2>
+              <h1 class="slide-title">Bespoke Residences<br>Crafted with <span class="text-gold">Precision</span></h1>
               <p class="slide-subtitle">Refined architectural proportions, disciplined site management, and lasting finishes.</p>
               <div class="slide-actions">
                 <a href="#recent-work" class="btn btn-gold">Explore Our Projects &rarr;</a>
@@ -103,8 +35,23 @@
           </div>
         </article>
 
+        <article class="slide" data-slide="1">
+          <img src="assets/images/Modern Dusk House with Warm Lighting.png" alt="Modern Dusk House with Warm Lighting constructed by Rudra Infracon &amp; Designs" class="slide-image">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="container slide-content-wrap">
+            <div class="slide-content">
+              <span class="slide-eyebrow">Commercial &amp; Corporate Architecture</span>
+              <h2 class="slide-title">Engineered Spaces<br>Built for <span class="text-gold">Enduring Value</span></h2>
+              <p class="slide-subtitle">Turnkey structural execution and contemporary facade engineering across Amritsar.</p>
+              <div class="slide-actions">
+                <a href="#recent-work" class="btn btn-gold">Explore Our Projects &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
         <article class="slide" data-slide="2">
-          <img src="assets/images/hero-slide-3.jpg" alt="Large-scale institutional and commercial building project" class="slide-image">
+          <img src="assets/images/SaveClip.App_468636572_18025086074622122_7657470019304698400_n.jpg" alt="Large-scale institutional and commercial building project" class="slide-image">
           <div class="slide-overlay" aria-hidden="true"></div>
           <div class="container slide-content-wrap">
             <div class="slide-content">
@@ -119,8 +66,8 @@
         </article>
       </div>
 
-      <button type="button" class="slider-arrow slider-prev" aria-label="Previous project slide">&#8249;</button>
-      <button type="button" class="slider-arrow slider-next" aria-label="Next project slide">&#8250;</button>
+      <button type="button" class="slider-arrow slider-prev" aria-label="Previous project slide"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+      <button type="button" class="slider-arrow slider-next" aria-label="Next project slide"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
 
       <div class="slider-dots" role="tablist" aria-label="Project slide pagination">
         <button type="button" class="slider-dot is-active" data-slide-to="0" role="tab" aria-selected="true" aria-label="Show slide 1"></button>
@@ -159,7 +106,7 @@
         </div>
 
         <div class="intro-cta-wrap">
-          <a href="#our-approach" class="btn btn-outline-gold">About Us &rarr;</a>
+          <a href="about.php" class="btn btn-outline-gold">About Us &rarr;</a>
         </div>
       </div>
     </section>
@@ -173,7 +120,7 @@
           <p class="section-subtext">
             From planning to completion, we deliver excellence with a focus on quality, innovation, and timely execution.
           </p>
-          <button type="button" class="btn btn-gold" data-open-enquiry>Explore Service &rarr;</button>
+          <a href="construction-service.php" class="btn btn-gold">Explore Service &rarr;</a>
         </div>
 
         <article class="feature-card">
@@ -183,7 +130,7 @@
           <div class="feature-card-body">
             <h3>Our Construction Service</h3>
             <p>Comprehensive, end-to-end construction services covering residential, commercial, and institutional developments.</p>
-            <a href="#site-footer" class="card-link">Learn More &rarr;</a>
+            <a href="construction-service.php" class="card-link">Learn More &rarr;</a>
           </div>
         </article>
 
@@ -194,7 +141,7 @@
           <div class="feature-card-body">
             <h3>Our Approach</h3>
             <p>Great construction begins with meticulous planning. We align architectural vision with practical engineering solutions.</p>
-            <a href="#site-footer" class="card-link">Learn More &rarr;</a>
+            <a href="quality-approach.php" class="card-link">Learn More &rarr;</a>
           </div>
         </article>
 
@@ -205,7 +152,7 @@
           <div class="feature-card-body">
             <h3>Our Commitment to Quality</h3>
             <p>Quality is non-negotiable at Rudra Infracon &amp; Designs. We source certified materials and follow the highest standards.</p>
-            <a href="#site-footer" class="card-link">Learn More &rarr;</a>
+            <a href="quality-approach.php" class="card-link">Learn More &rarr;</a>
           </div>
         </article>
       </div>
@@ -220,7 +167,7 @@
           <p class="section-subtext">
             A portfolio of our completed projects, showcasing structural quality and architectural expertise.
           </p>
-          <button type="button" class="btn btn-gold" data-open-enquiry>View All Projects &rarr;</button>
+          <a href="projects.php" class="btn btn-gold">View All Projects &rarr;</a>
         </div>
 
         <article class="project-card">
@@ -252,6 +199,68 @@
       </div>
     </section>
 
+    <!-- 5b. Vision & Capabilities Showcase -->
+    <section id="vision-showcase" class="vision-section" aria-labelledby="vision-heading">
+      <div class="container">
+        <div class="vision-top-header">
+          <span class="kicker-teal">Rudra Infracon &amp; Designs</span>
+          <h2 class="section-heading">Rudra Infracon &amp; Designs</h2>
+          <p class="vision-top-tags">Construction Services &middot; Turnkey Construction Solutions &middot; Building Contractors &middot; Architectural Design &middot; Structural Planning</p>
+        </div>
+
+        <div class="vision-3col-grid">
+          <div class="vision-left">
+            <h2 id="vision-heading" class="vision-title">
+              TRANSFORMING<br>VISIONS INTO<br><span class="vision-accent-text">CONCRETE<br>REALITIES</span>
+            </h2>
+            <p class="vision-desc">
+              We deliver comprehensive construction solutions that ensure durability, precision, and seamless project execution tailored to your vision.
+            </p>
+            <div class="vision-actions">
+              <a href="tel:+917986865095" class="btn btn-teal">Call Now</a>
+              <button type="button" class="btn btn-outline-teal" data-open-enquiry>Get a Consultation</button>
+            </div>
+            <p class="vision-footnote">Real Estate Builders &amp; Construction Company</p>
+          </div>
+
+          <div class="vision-center">
+            <div class="vision-circle-frame">
+              <img src="assets/images/Modern Building with Blue Halo Backdrop.png" alt="Modern Building with Blue Halo Backdrop by Rudra Infracon &amp; Designs" loading="lazy">
+            </div>
+          </div>
+
+          <div class="vision-right">
+            <div class="vision-hex-item">
+              <div class="vision-hex-icon"><i class="fa-regular fa-building" aria-hidden="true"></i></div>
+              <span>Construction Services</span>
+            </div>
+            <div class="vision-hex-item">
+              <div class="vision-hex-icon"><i class="fa-regular fa-handshake" aria-hidden="true"></i></div>
+              <span>Turnkey Construction Solutions</span>
+            </div>
+            <div class="vision-hex-item">
+              <div class="vision-hex-icon"><i class="fa-solid fa-helmet-safety" aria-hidden="true"></i></div>
+              <span>Building Contractors</span>
+            </div>
+            <div class="vision-hex-item">
+              <div class="vision-hex-icon"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i></div>
+              <span>Architectural Design</span>
+            </div>
+            <div class="vision-hex-item">
+              <div class="vision-hex-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></div>
+              <span>Structural Planning</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="vision-bottom-bar">
+          <span><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Customer-Focused Approach</span>
+          <span class="vision-bar-divider" aria-hidden="true"></span>
+          <span><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Quality-Driven Service</span>
+        </div>
+      </div>
+    </section>
+
     <!-- 6. Dark Teal "Built on Trust. Driven by Excellence." Strip -->
     <section id="why-choose" class="trust-strip" aria-labelledby="trust-heading">
       <div class="container trust-grid">
@@ -261,7 +270,7 @@
           <p class="trust-desc">
             With a commitment to quality, innovation, and client satisfaction, we turn your vision into lasting structures.
           </p>
-          <button type="button" class="btn btn-gold" data-open-enquiry>Learn More &rarr;</button>
+          <a href="quality-approach.php" class="btn btn-gold">Learn More &rarr;</a>
         </div>
 
         <div class="trust-pillars">
@@ -411,86 +420,4 @@
     </section>
   </main>
 
-  <!-- 9. Corporate Footer -->
-  <footer id="site-footer" class="site-footer" role="contentinfo">
-    <div class="container footer-grid">
-      <div class="footer-col">
-        <a href="index.html" class="footer-logo-lockup">
-          <img src="assets/images/Rudra Construction Logo with Swoosh.png" alt="Rudra Infracon &amp; Designs Logo">
-          <div>
-            <span class="footer-brand-name">Rudra Infracon &amp; Designs</span>
-            <span class="footer-brand-tagline">We Build Right.</span>
-          </div>
-        </a>
-      </div>
-
-      <div class="footer-col">
-        <h3 class="footer-heading">Navigation</h3>
-        <ul class="footer-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="#company-intro">About Us</a></li>
-          <li><a href="#our-approach">Construction Service</a></li>
-          <li><a href="#recent-work">Projects</a></li>
-          <li><a href="#why-choose">Quality &amp; Approach</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h3 class="footer-heading">Contact Details</h3>
-        <ul class="footer-contact-list">
-          <li>Ranjit Avenue, Amritsar</li>
-          <li><a href="tel:+917986865095">7986865095</a></li>
-          <li><a href="tel:+919646186490">9646186490</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h3 class="footer-heading">Start Your Project</h3>
-        <p class="footer-summary">Precision-engineered residential, commercial, and institutional construction in Amritsar.</p>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <div class="container footer-bottom-inner">
-        <p>&copy; 2026 Rudra Infracon &amp; Designs. All rights reserved.</p>
-        <p>Website by Punjab IT.</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Enquiry Modal -->
-  <div class="enquiry-modal" id="enquiry-modal" role="dialog" aria-modal="true" aria-labelledby="enquiry-modal-title" hidden>
-    <div class="enquiry-backdrop" data-close-enquiry></div>
-    <div class="enquiry-dialog">
-      <button type="button" class="enquiry-close" aria-label="Close enquiry form" data-close-enquiry>&times;</button>
-      <span class="enquiry-kicker">Rudra Infracon &amp; Designs</span>
-      <h2 id="enquiry-modal-title" class="enquiry-title">Project Enquiry</h2>
-      <p class="enquiry-subtitle">Share your project requirements and our team in Ranjit Avenue, Amritsar will get back to you.</p>
-      <form id="enquiry-form" class="enquiry-form" novalidate>
-        <div class="form-group">
-          <label for="enquiry-name">Full Name</label>
-          <input type="text" id="enquiry-name" name="name" required placeholder="Your full name">
-        </div>
-        <div class="form-row">
-          <div class="form-group">
-            <label for="enquiry-phone">Phone Number</label>
-            <input type="tel" id="enquiry-phone" name="phone" required placeholder="e.g. 9876543210">
-          </div>
-          <div class="form-group">
-            <label for="enquiry-location">Project Location</label>
-            <input type="text" id="enquiry-location" name="location" placeholder="e.g. Ranjit Avenue, Amritsar">
-          </div>
-        </div>
-        <div class="form-group">
-          <label for="enquiry-message">Project Details</label>
-          <textarea id="enquiry-message" name="message" rows="3" required placeholder="Brief description of your construction requirement..."></textarea>
-        </div>
-        <button type="submit" class="btn btn-gold btn-full">Submit Enquiry</button>
-        <p class="form-status" id="enquiry-status" role="status" aria-live="polite"></p>
-      </form>
-    </div>
-  </div>
-
-  <script src="assets/js/main.js" defer></script>
-</body>
-</html>
+<?php include 'includes/footer.php'; ?>
