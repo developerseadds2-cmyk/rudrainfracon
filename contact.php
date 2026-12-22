@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=11">
 </head>
 <body>
 <?php include 'includes/header.php'; ?>
@@ -25,7 +25,7 @@
     </section>
 
     <section class="split-cards-section">
-      <div class="container" style="display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: start;">
+      <div class="container two-col-responsive" style="align-items: start;">
         <div>
           <span class="kicker-teal">Reach Us</span>
           <h2 class="section-heading">Office &amp; Location</h2>

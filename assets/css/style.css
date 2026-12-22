@@ -1746,3 +1746,29 @@ button {
   transform: translateY(0);
 }
 .floating-back-top:hover { background: var(--gold-500); color: var(--navy-950); }
+
+.two-col-responsive { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: center; }
+@media (max-width: 860px) {
+  .two-col-responsive { grid-template-columns: 1fr; gap: 28px; }
+}
+
+.brand-logo { width: 165px; margin-left: -4px; }
+.footer-logo-lockup img { width: 145px; }
+
+@media (max-width: 600px) {
+  .brand-lockup { gap: 8px; }
+  .brand-logo { width: 76px; margin-left: 0; }
+  .brand-name { font-size: 0.92rem; }
+  .brand-tagline { font-size: 0.55rem; letter-spacing: 0.1em; }
+  .slide-title { font-size: 1.55rem; line-height: 1.15; }
+  .slide-subtitle { font-size: 0.86rem; margin-bottom: 16px; }
+  .slide-actions .btn { padding: 8px 14px; font-size: 0.72rem; }
+  .hero-slider { height: 340px; }
+  .slider-arrow { display: none !important; }
+  .floating-whatsapp { width: 40px; height: 40px; font-size: 1.25rem; bottom: 14px; right: 14px; }
+  .floating-back-top { width: 36px; height: 36px; font-size: 0.85rem; bottom: 62px; right: 16px; }
+  .footer-logo-lockup { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .trust-heading { font-size: 1.5rem; line-height: 1.2; }
+  .vision-title { font-size: 1.35rem; line-height: 1.2; }
+  .vision-title br { display: none; }
+}

@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=11">
 </head>
 <body>
 <?php include 'includes/header.php'; ?>
@@ -24,24 +24,46 @@
       </div>
     </section>
 
-    <section class="split-cards-section" style="padding-bottom: 24px;">
-      <div class="container" style="display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: center;">
+    <section class="split-cards-section" style="padding-bottom: 40px;">
+      <div class="container two-col-responsive">
         <div style="border-radius: 4px; overflow: hidden; box-shadow: 0 12px 30px rgba(10, 34, 51, 0.1);">
           <img src="assets/images/hero-slide-1.jpg" alt="Rudra Infracon &amp; Designs — Commercial and Residential Construction in Amritsar" loading="lazy">
         </div>
         <div>
-          <span class="kicker-teal">Building Trust Through Expert Craftsmanship</span>
-          <h2 class="section-heading">Transforming Visions Into Reality</h2>
+          <span class="kicker-teal">Who We Are?</span>
+          <h2 class="section-heading">From Concept to Creation &ndash; We Build with Trust, Quality and Commitment.</h2>
           <p class="section-subtext" style="margin-bottom: 14px;">
-            We deliver comprehensive construction and design solutions that ensure durable, efficient, and aesthetically pleasing buildings tailored to your vision.
+            <strong>Rudra Infracon &amp; Designs</strong> is a professional construction and infrastructure company committed to delivering high-quality construction solutions with innovation, precision and reliability.
+          </p>
+          <p class="section-subtext" style="margin-bottom: 14px;">
+            We specialize in residential, commercial, industrial and luxury villa construction, offering complete solutions from architectural planning and structural design to civil construction and turnkey project execution.
           </p>
           <p class="section-subtext" style="margin-bottom: 20px;">
-            Based in Ranjit Avenue, Amritsar, <strong>Rudra Infracon &amp; Designs</strong> is a 100% customer-focused construction company committed to quality excellence and transparent execution.
+            With a strong focus on quality workmanship, modern construction techniques, transparency and timely project delivery, we transform our clients&rsquo; visions into exceptional spaces.
           </p>
           <div style="display: flex; flex-wrap: wrap; gap: 12px;">
             <a href="tel:+917986865095" class="btn btn-teal"><i class="fa-solid fa-phone" style="margin-right: 8px;" aria-hidden="true"></i> Call Now</a>
             <button type="button" class="btn btn-outline-teal" data-open-enquiry>Get a Consultation</button>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: linear-gradient(95deg, var(--teal-900) 0%, var(--navy-900) 100%); color: var(--white); padding: 52px 0; border-top: 3px solid var(--gold-500);">
+      <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 36px;">
+        <div style="border-left: 3px solid var(--gold-500); padding-left: 22px;">
+          <span class="kicker-gold">Our Mission</span>
+          <h3 style="margin: 0 0 10px; font-family: var(--font-display); font-size: 1.8rem; color: var(--white);">Lasting Value &amp; Strong Foundations</h3>
+          <p style="margin: 0; font-size: 0.94rem; color: rgba(255,255,255,0.86); line-height: 1.7;">
+            At Rudra Infracon &amp; Designs, we believe that every structure tells a story. Our mission is not just to construct buildings but to create lasting value, strong foundations and spaces that inspire generations.
+          </p>
+        </div>
+        <div style="border-left: 3px solid var(--gold-500); padding-left: 22px;">
+          <span class="kicker-gold">Our Vision</span>
+          <h3 style="margin: 0 0 10px; font-family: var(--font-display); font-size: 1.8rem; color: var(--white);">Engineering Excellence &amp; Reliability</h3>
+          <p style="margin: 0; font-size: 0.94rem; color: rgba(255,255,255,0.86); line-height: 1.7;">
+            Our approach combines technical expertise, thoughtful planning, premium materials and dedicated project management to ensure every project meets the highest standards of quality and durability.
+          </p>
         </div>
       </div>
     </section>
@@ -86,14 +108,14 @@
           <span class="kicker-teal">Why Rudra Infracon</span>
           <h2 class="section-heading" style="margin-bottom: 0;">What We Offer</h2>
         </div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; text-align: center;">
-          <div class="feature-card" style="padding: 20px 12px;"><i class="fa-solid fa-helmet-safety" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Quality Service</h3></div>
-          <div class="feature-card" style="padding: 20px 12px;"><i class="fa-solid fa-users" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Trusted Team</h3></div>
-          <div class="feature-card" style="padding: 20px 12px;"><i class="fa-solid fa-indian-rupee-sign" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Affordable Pricing</h3></div>
-          <div class="feature-card" style="padding: 20px 12px;"><i class="fa-solid fa-headset" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Fast Support</h3></div>
-          <div class="feature-card" style="padding: 20px 12px;"><i class="fa-solid fa-shield-halved" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Best Products</h3></div>
-          <div class="feature-card" style="padding: 20px 12px;"><i class="fa-solid fa-thumbs-up" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Customer Satisfaction</h3></div>
-          <div class="feature-card" style="padding: 20px 12px;"><i class="fa-solid fa-handshake" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Reliable Solutions</h3></div>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; text-align: center;">
+          <div class="feature-card" style="flex: 1 1 150px; padding: 20px 12px;"><i class="fa-solid fa-helmet-safety" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Quality Service</h3></div>
+          <div class="feature-card" style="flex: 1 1 150px; padding: 20px 12px;"><i class="fa-solid fa-users" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Trusted Team</h3></div>
+          <div class="feature-card" style="flex: 1 1 150px; padding: 20px 12px;"><i class="fa-solid fa-indian-rupee-sign" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Affordable Pricing</h3></div>
+          <div class="feature-card" style="flex: 1 1 150px; padding: 20px 12px;"><i class="fa-solid fa-headset" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Fast Support</h3></div>
+          <div class="feature-card" style="flex: 1 1 150px; padding: 20px 12px;"><i class="fa-solid fa-shield-halved" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Best Products</h3></div>
+          <div class="feature-card" style="flex: 1 1 150px; padding: 20px 12px;"><i class="fa-solid fa-thumbs-up" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Customer Satisfaction</h3></div>
+          <div class="feature-card" style="flex: 1 1 150px; padding: 20px 12px;"><i class="fa-solid fa-handshake" style="font-size: 1.5rem; color: var(--teal-800); margin-bottom: 10px;" aria-hidden="true"></i><h3 style="font-size: 0.9rem; margin: 0;">Reliable Solutions</h3></div>
         </div>
       </div>
     </section>

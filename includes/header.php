@@ -7,7 +7,7 @@ $currentPage = basename($_SERVER['PHP_SELF']);
     <div class="header-top-band">
       <div class="container header-inner">
         <a href="./" class="brand-lockup" aria-label="Rudra Infracon &amp; Designs Home">
-          <img src="assets/images/Rudra Construction Logo with Swoosh.png" alt="Rudra Infracon &amp; Designs Logo" class="brand-logo">
+          <img src="assets/images/rudralogoo.jpg" alt="Rudra Infracon &amp; Designs Logo" class="brand-logo">
           <div class="brand-text">
             <span class="brand-name">Rudra Infracon &amp; Designs</span>
             <span class="brand-tagline">WE BUILD RIGHT.</span>

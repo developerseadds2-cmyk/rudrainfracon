@@ -2,7 +2,7 @@
     <div class="container footer-grid">
       <div class="footer-col">
         <a href="./" class="footer-logo-lockup">
-          <img src="assets/images/Rudra Construction Logo with Swoosh.png" alt="Rudra Infracon &amp; Designs Logo">
+          <img src="assets/images/rudralogoo.jpg" alt="Rudra Infracon &amp; Designs Logo">
           <div><span class="footer-brand-name">Rudra Infracon &amp; Designs</span><span class="footer-brand-tagline">We Build Right.</span></div>
         </a>
       </div>
