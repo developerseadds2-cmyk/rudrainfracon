@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=17">
+  <link rel="stylesheet" href="assets/css/style.css?v=20">
 </head>
 <body>
 <?php include 'includes/header.php'; ?>
@@ -21,50 +21,64 @@
     <section id="project-showcase" class="hero-slider" aria-label="Featured Architectural Projects">
       <div class="slider-track">
         <article class="slide is-active" data-slide="0">
-          <video class="slide-image" autoplay muted loop playsinline>
-            <source src="assets/images/work/IMG_3382.MOV" type="video/mp4">
-          </video>
+          <video class="slide-image" autoplay muted loop playsinline><source src="assets/images/work/rura video/1.mp4" type="video/mp4"></video>
           <div class="slide-overlay" aria-hidden="true"></div>
-          <div class="container slide-content-wrap">
-            <div class="slide-content">
-              <span class="slide-eyebrow">Residential Landmarks</span>
-              <h1 class="slide-title">Bespoke Residences<br>Crafted with <span class="text-gold">Precision</span></h1>
-              <p class="slide-subtitle">Refined architectural proportions, disciplined site management, and lasting finishes.</p>
-              <div class="slide-actions">
-                <a href="#recent-work" class="btn btn-gold">Explore Our Projects &rarr;</a>
-              </div>
-            </div>
-          </div>
+          <div class="container slide-content-wrap"><div class="slide-content"><span class="slide-eyebrow">Residential Landmarks</span><h1 class="slide-title">Bespoke Residences<br>Crafted with <span class="text-gold">Precision</span></h1><p class="slide-subtitle">Refined proportions, disciplined site management, and lasting finishes.</p><div class="slide-actions"><a href="projects.php" class="btn btn-gold">Explore Our Projects &rarr;</a></div></div></div>
         </article>
-
         <article class="slide" data-slide="1">
-          <img src="assets/images/work/IMG_6296.JPG" alt="Modern Construction Project by Rudra Infracon &amp; Designs" class="slide-image">
+          <video class="slide-image" autoplay muted loop playsinline><source src="assets/images/work/rura video/2.mp4" type="video/mp4"></video>
           <div class="slide-overlay" aria-hidden="true"></div>
-          <div class="container slide-content-wrap">
-            <div class="slide-content">
-              <span class="slide-eyebrow">Commercial &amp; Corporate Architecture</span>
-              <h2 class="slide-title">Engineered Spaces<br>Built for <span class="text-gold">Enduring Value</span></h2>
-              <p class="slide-subtitle">Turnkey structural execution and contemporary facade engineering across Amritsar, Jalandhar &amp; Ludhiana.</p>
-              <div class="slide-actions">
-                <a href="#recent-work" class="btn btn-gold">Explore Our Projects &rarr;</a>
-              </div>
-            </div>
-          </div>
+          <div class="container slide-content-wrap"><div class="slide-content"><span class="slide-eyebrow">Turnkey Execution</span><h2 class="slide-title">Engineered Spaces<br>Built for <span class="text-gold">Enduring Value</span></h2><p class="slide-subtitle">Turnkey structural execution across Amritsar, Jalandhar &amp; Ludhiana.</p><div class="slide-actions"><a href="projects.php" class="btn btn-gold">Explore Our Projects &rarr;</a></div></div></div>
         </article>
-
         <article class="slide" data-slide="2">
-          <img src="assets/images/work/IMG_6301.JPG" alt="Residential and Commercial Construction by Rudra Infracon &amp; Designs" class="slide-image">
+          <video class="slide-image" autoplay muted loop playsinline><source src="assets/images/work/rura video/3.mp4" type="video/mp4"></video>
           <div class="slide-overlay" aria-hidden="true"></div>
-          <div class="container slide-content-wrap">
-            <div class="slide-content">
-              <span class="slide-eyebrow">Institutional &amp; Turnkey Delivery</span>
-              <h2 class="slide-title">Structural Integrity<br>Meets <span class="text-gold">Modern Design</span></h2>
-              <p class="slide-subtitle">Delivered on schedule with uncompromising safety and material standards.</p>
-              <div class="slide-actions">
-                <a href="#recent-work" class="btn btn-gold">Explore Our Projects &rarr;</a>
-              </div>
-            </div>
-          </div>
+          <div class="container slide-content-wrap"><div class="slide-content"><span class="slide-eyebrow">Civil &amp; Structural Work</span><h2 class="slide-title">Structural Integrity<br>Meets <span class="text-gold">Modern Design</span></h2><p class="slide-subtitle">Delivered on schedule with uncompromising safety and material standards.</p><div class="slide-actions"><a href="projects.php" class="btn btn-gold">Explore Our Projects &rarr;</a></div></div></div>
+        </article>
+        <article class="slide" data-slide="3">
+          <video class="slide-image" autoplay muted loop playsinline><source src="assets/images/work/rura video/4.mp4" type="video/mp4"></video>
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="container slide-content-wrap"><div class="slide-content"><span class="slide-eyebrow">On-Site Progress</span><h2 class="slide-title">Disciplined Site<br>Execution &amp; <span class="text-gold">Quality</span></h2><p class="slide-subtitle">Supervised by experienced civil engineers at every milestone.</p><div class="slide-actions"><a href="projects.php" class="btn btn-gold">Explore Our Projects &rarr;</a></div></div></div>
+        </article>
+        <article class="slide" data-slide="4">
+          <video class="slide-image" autoplay muted loop playsinline><source src="assets/images/work/rura video/5.mp4" type="video/mp4"></video>
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="container slide-content-wrap"><div class="slide-content"><span class="slide-eyebrow">Rudra Infracon &amp; Designs</span><h2 class="slide-title">Strong Foundations.<br><span class="text-gold">Lasting Structures.</span></h2><p class="slide-subtitle">12+ years of trusted construction excellence in Punjab.</p><div class="slide-actions"><a href="projects.php" class="btn btn-gold">Explore Our Projects &rarr;</a></div></div></div>
+        </article>
+        <article class="slide" data-slide="5">
+          <img src="assets/images/work/IMG_6296.JPG" alt="Rudra Infracon &amp; Designs project" class="slide-image">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="container slide-content-wrap"><div class="slide-content"><span class="slide-eyebrow">Completed Work</span><h2 class="slide-title">Modern Elevations<br>Built with <span class="text-gold">Care</span></h2><p class="slide-subtitle">Certified materials and superior workmanship on every build.</p><div class="slide-actions"><a href="projects.php" class="btn btn-gold">Explore Our Projects &rarr;</a></div></div></div>
+        </article>
+        <article class="slide" data-slide="6">
+          <img src="assets/images/work/IMG_6301.JPG" alt="Rudra Infracon &amp; Designs project" class="slide-image">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="container slide-content-wrap"><div class="slide-content"><span class="slide-eyebrow">Commercial &amp; Residential</span><h2 class="slide-title">Transforming Visions<br>Into <span class="text-gold">Reality</span></h2><p class="slide-subtitle">End-to-end civil construction across Amritsar, Jalandhar &amp; Ludhiana.</p><div class="slide-actions"><a href="projects.php" class="btn btn-gold">Explore Our Projects &rarr;</a></div></div></div>
+        </article>
+        <article class="slide" data-slide="7">
+          <img src="assets/images/work/IMG_6544.JPG" alt="Rudra Infracon &amp; Designs project" class="slide-image">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="container slide-content-wrap"><div class="slide-content"><span class="slide-eyebrow">Turnkey Solutions</span><h2 class="slide-title">From Concept<br>To <span class="text-gold">Creation</span></h2><p class="slide-subtitle">Transparent timelines and single-point accountability.</p><div class="slide-actions"><a href="projects.php" class="btn btn-gold">Explore Our Projects &rarr;</a></div></div></div>
+        </article>
+        <article class="slide" data-slide="8">
+          <img src="assets/images/work/IMG_3769.JPG" alt="Rudra Infracon &amp; Designs project" class="slide-image">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="container slide-content-wrap"><div class="slide-content"><span class="slide-eyebrow">Interior &amp; Finishing</span><h2 class="slide-title">Refined Finishes.<br><span class="text-gold">We Build Right.</span></h2><p class="slide-subtitle">Attention to detail from structural framing to final handover.</p><div class="slide-actions"><a href="projects.php" class="btn btn-gold">Explore Our Projects &rarr;</a></div></div></div>
+        </article>
+        <article class="slide" data-slide="9">
+          <img src="assets/images/work/IMG_3772.JPG" alt="Rudra Infracon &amp; Designs project" class="slide-image">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="container slide-content-wrap"><div class="slide-content"><span class="slide-eyebrow">Quality Assurance</span><h2 class="slide-title">Built to Stand<br>For <span class="text-gold">Generations</span></h2><p class="slide-subtitle">Strict IS-code compliance and structural testing.</p><div class="slide-actions"><a href="projects.php" class="btn btn-gold">Explore Our Projects &rarr;</a></div></div></div>
+        </article>
+        <article class="slide" data-slide="10">
+          <img src="assets/images/work/IMG_3954.JPG" alt="Rudra Infracon &amp; Designs project" class="slide-image">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="container slide-content-wrap"><div class="slide-content"><span class="slide-eyebrow">Building Contractors</span><h2 class="slide-title">Trusted Across<br><span class="text-gold">Punjab</span></h2><p class="slide-subtitle">100+ completed projects and 50+ five-star Google reviews.</p><div class="slide-actions"><a href="projects.php" class="btn btn-gold">Explore Our Projects &rarr;</a></div></div></div>
+        </article>
+        <article class="slide" data-slide="11">
+          <img src="assets/images/work/IMG_5451.JPG" alt="Rudra Infracon &amp; Designs project" class="slide-image">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="container slide-content-wrap"><div class="slide-content"><span class="slide-eyebrow">Start Your Build</span><h2 class="slide-title">Partner With<br><span class="text-gold">Rudra Infracon</span></h2><p class="slide-subtitle">Visit our office in Ranjit Avenue, Amritsar for a consultation.</p><div class="slide-actions"><a href="contact.php" class="btn btn-gold">Contact Us &rarr;</a></div></div></div>
         </article>
       </div>
 
@@ -75,6 +89,15 @@
         <button type="button" class="slider-dot is-active" data-slide-to="0" role="tab" aria-selected="true" aria-label="Show slide 1"></button>
         <button type="button" class="slider-dot" data-slide-to="1" role="tab" aria-selected="false" aria-label="Show slide 2"></button>
         <button type="button" class="slider-dot" data-slide-to="2" role="tab" aria-selected="false" aria-label="Show slide 3"></button>
+        <button type="button" class="slider-dot" data-slide-to="3" role="tab" aria-selected="false" aria-label="Show slide 4"></button>
+        <button type="button" class="slider-dot" data-slide-to="4" role="tab" aria-selected="false" aria-label="Show slide 5"></button>
+        <button type="button" class="slider-dot" data-slide-to="5" role="tab" aria-selected="false" aria-label="Show slide 6"></button>
+        <button type="button" class="slider-dot" data-slide-to="6" role="tab" aria-selected="false" aria-label="Show slide 7"></button>
+        <button type="button" class="slider-dot" data-slide-to="7" role="tab" aria-selected="false" aria-label="Show slide 8"></button>
+        <button type="button" class="slider-dot" data-slide-to="8" role="tab" aria-selected="false" aria-label="Show slide 9"></button>
+        <button type="button" class="slider-dot" data-slide-to="9" role="tab" aria-selected="false" aria-label="Show slide 10"></button>
+        <button type="button" class="slider-dot" data-slide-to="10" role="tab" aria-selected="false" aria-label="Show slide 11"></button>
+        <button type="button" class="slider-dot" data-slide-to="11" role="tab" aria-selected="false" aria-label="Show slide 12"></button>
       </div>
     </section>
 
