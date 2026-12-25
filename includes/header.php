@@ -7,7 +7,7 @@ $currentPage = basename($_SERVER['PHP_SELF']);
     <div class="header-top-band">
       <div class="container header-inner">
         <a href="./" class="brand-lockup" aria-label="Rudra Infracon &amp; Designs Home">
-          <img src="assets/images/rudralogoo.jpg" alt="Rudra Infracon &amp; Designs Logo" class="brand-logo">
+          <img src="assets/images/Rudra Infracon Monogram Logo.png" alt="Rudra Infracon &amp; Designs Logo" class="brand-logo">
           <div class="brand-text">
             <span class="brand-name">Rudra Infracon &amp; Designs</span>
             <span class="brand-tagline">WE BUILD RIGHT.</span>
@@ -37,7 +37,7 @@ $currentPage = basename($_SERVER['PHP_SELF']);
           <li><a href="quality-approach.php" class="nav-link<?php echo $currentPage === 'quality-approach.php' ? ' is-active' : ''; ?>"<?php echo $currentPage === 'quality-approach.php' ? ' aria-current="page"' : ''; ?>>Quality &amp; Approach</a></li>
           <li><a href="contact.php" class="nav-link<?php echo $currentPage === 'contact.php' ? ' is-active' : ''; ?>"<?php echo $currentPage === 'contact.php' ? ' aria-current="page"' : ''; ?>>Contact Us</a></li>
         </ul>
-        <div class="nav-location"><span>Ranjit Avenue, Amritsar</span></div>
+        <div class="nav-location"><span>Amritsar &middot; Jalandhar &middot; Ludhiana</span></div>
       </div>
     </nav>
   </header>

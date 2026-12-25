@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=11">
+  <link rel="stylesheet" href="assets/css/style.css?v=17">
 </head>
 <body>
 <?php include 'includes/header.php'; ?>
@@ -20,14 +20,14 @@
       <div class="container">
         <span class="kicker-gold">Rudra Infracon &amp; Designs</span>
         <h1 class="page-banner-title">About Us</h1>
-        <p class="page-banner-sub">We Build Right — delivering structurally sound, architecturally refined buildings across Amritsar and Punjab.</p>
+        <p class="page-banner-sub">We Build Right — delivering structurally sound, architecturally refined buildings across Amritsar, Jalandhar &amp; Ludhiana.</p>
       </div>
     </section>
 
     <section class="split-cards-section" style="padding-bottom: 40px;">
       <div class="container two-col-responsive">
         <div style="border-radius: 4px; overflow: hidden; box-shadow: 0 12px 30px rgba(10, 34, 51, 0.1);">
-          <img src="assets/images/hero-slide-1.jpg" alt="Rudra Infracon &amp; Designs — Commercial and Residential Construction in Amritsar" loading="lazy">
+          <img src="assets/images/work/IMG_6296.JPG" alt="Rudra Infracon &amp; Designs — Commercial and Residential Construction in Amritsar" loading="lazy" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover;">
         </div>
         <div>
           <span class="kicker-teal">Who We Are?</span>
@@ -79,21 +79,21 @@
           <button type="button" class="btn btn-gold" data-open-enquiry>Work With Us &rarr;</button>
         </div>
         <article class="feature-card">
-          <div class="feature-card-img"><img src="assets/images/editorial-service.jpg" alt="On-site engineering team" loading="lazy"></div>
+          <div class="feature-card-img"><img src="assets/images/work/IMG_3769.JPG" alt="On-site engineering team" loading="lazy"></div>
           <div class="feature-card-body">
             <h3>100+ Projects Completed</h3>
             <p>A proven track record across residential, commercial, and institutional developments.</p>
           </div>
         </article>
         <article class="feature-card">
-          <div class="feature-card-img"><img src="assets/images/editorial-approach.jpg" alt="Architectural planning" loading="lazy"></div>
+          <div class="feature-card-img"><img src="assets/images/work/IMG_3771.JPG" alt="Architectural planning" loading="lazy"></div>
           <div class="feature-card-body">
-            <h3>15+ Years Experience</h3>
+            <h3>12+ Years Experience</h3>
             <p>Deep local expertise in soil conditions, structural engineering, and modern finishes.</p>
           </div>
         </article>
         <article class="feature-card">
-          <div class="feature-card-img"><img src="assets/images/editorial-quality.jpg" alt="Precision craftsmanship" loading="lazy"></div>
+          <div class="feature-card-img"><img src="assets/images/work/IMG_3772.JPG" alt="Precision craftsmanship" loading="lazy"></div>
           <div class="feature-card-body">
             <h3>100% Client Satisfaction</h3>
             <p>Rated 4.9 stars on Google across 50+ verified client reviews in Amritsar.</p>

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=11">
+  <link rel="stylesheet" href="assets/css/style.css?v=17">
 </head>
 <body>
 <?php include 'includes/header.php'; ?>
@@ -21,7 +21,9 @@
     <section id="project-showcase" class="hero-slider" aria-label="Featured Architectural Projects">
       <div class="slider-track">
         <article class="slide is-active" data-slide="0">
-          <img src="assets/images/SaveClip.App_468780950_18025086050622122_8807578957830869873_n.jpg" alt="Luxury contemporary residential development" class="slide-image">
+          <video class="slide-image" autoplay muted loop playsinline>
+            <source src="assets/images/work/IMG_3382.MOV" type="video/mp4">
+          </video>
           <div class="slide-overlay" aria-hidden="true"></div>
           <div class="container slide-content-wrap">
             <div class="slide-content">
@@ -36,13 +38,13 @@
         </article>
 
         <article class="slide" data-slide="1">
-          <img src="assets/images/Modern Dusk House with Warm Lighting.png" alt="Modern Dusk House with Warm Lighting constructed by Rudra Infracon &amp; Designs" class="slide-image">
+          <img src="assets/images/work/IMG_6296.JPG" alt="Modern Construction Project by Rudra Infracon &amp; Designs" class="slide-image">
           <div class="slide-overlay" aria-hidden="true"></div>
           <div class="container slide-content-wrap">
             <div class="slide-content">
               <span class="slide-eyebrow">Commercial &amp; Corporate Architecture</span>
               <h2 class="slide-title">Engineered Spaces<br>Built for <span class="text-gold">Enduring Value</span></h2>
-              <p class="slide-subtitle">Turnkey structural execution and contemporary facade engineering across Amritsar.</p>
+              <p class="slide-subtitle">Turnkey structural execution and contemporary facade engineering across Amritsar, Jalandhar &amp; Ludhiana.</p>
               <div class="slide-actions">
                 <a href="#recent-work" class="btn btn-gold">Explore Our Projects &rarr;</a>
               </div>
@@ -51,7 +53,7 @@
         </article>
 
         <article class="slide" data-slide="2">
-          <img src="assets/images/SaveClip.App_468636572_18025086074622122_7657470019304698400_n.jpg" alt="Large-scale institutional and commercial building project" class="slide-image">
+          <img src="assets/images/work/IMG_6301.JPG" alt="Residential and Commercial Construction by Rudra Infracon &amp; Designs" class="slide-image">
           <div class="slide-overlay" aria-hidden="true"></div>
           <div class="container slide-content-wrap">
             <div class="slide-content">
@@ -87,7 +89,7 @@
           </div>
           <div class="stat-item">
             <i class="fa-regular fa-user stat-icon" aria-hidden="true"></i>
-            <span class="stat-number" data-target="15" data-suffix="+">15+</span>
+            <span class="stat-number" data-target="12" data-suffix="+">12+</span>
             <span class="stat-label">Years Experience</span>
           </div>
           <div class="stat-item">
@@ -125,7 +127,7 @@
 
         <article class="feature-card">
           <div class="feature-card-img">
-            <img src="assets/images/editorial-service.jpg" alt="Site engineers reviewing construction blueprints" loading="lazy">
+            <img src="assets/images/work/IMG_3769.JPG" alt="Site engineers and construction execution" loading="lazy">
           </div>
           <div class="feature-card-body">
             <h3>Our Construction Service</h3>
@@ -136,7 +138,7 @@
 
         <article class="feature-card">
           <div class="feature-card-img">
-            <img src="assets/images/editorial-approach.jpg" alt="Architectural blueprints and material samples" loading="lazy">
+            <img src="assets/images/work/IMG_3774.JPG" alt="Construction planning and site work" loading="lazy">
           </div>
           <div class="feature-card-body">
             <h3>Our Approach</h3>
@@ -147,7 +149,7 @@
 
         <article class="feature-card">
           <div class="feature-card-img">
-            <img src="assets/images/editorial-quality.jpg" alt="Precision concrete, glass, and steel detail" loading="lazy">
+            <img src="assets/images/work/IMG_3772.JPG" alt="Precision structural quality" loading="lazy">
           </div>
           <div class="feature-card-body">
             <h3>Our Commitment to Quality</h3>
@@ -171,25 +173,25 @@
         </div>
 
         <article class="project-card">
-          <img src="assets/images/hero-slide-1.jpg" alt="Corporate Office Complex in Amritsar" loading="lazy">
+          <img src="assets/images/work/IMG_6296.JPG" alt="Corporate Office Complex in Amritsar" loading="lazy">
           <div class="project-card-overlay">
             <span class="project-tag">Commercial</span>
             <h3>Corporate Office Complex</h3>
-            <span class="project-loc">Amritsar</span>
+            <span class="project-loc">Amritsar &middot; Jalandhar &middot; Ludhiana</span>
           </div>
         </article>
 
         <article class="project-card">
-          <img src="assets/images/hero-slide-2.jpg" alt="Luxury Residence in Amritsar" loading="lazy">
+          <img src="assets/images/work/IMG_6301.JPG" alt="Luxury Residence in Amritsar" loading="lazy">
           <div class="project-card-overlay">
             <span class="project-tag">Residential</span>
             <h3>Luxury Residence</h3>
-            <span class="project-loc">Amritsar</span>
+            <span class="project-loc">Amritsar &middot; Jalandhar &middot; Ludhiana</span>
           </div>
         </article>
 
         <article class="project-card">
-          <img src="assets/images/hero-slide-3.jpg" alt="Institutional &amp; Commercial Facility in Punjab" loading="lazy">
+          <img src="assets/images/work/IMG_6544.JPG" alt="Institutional &amp; Commercial Facility in Punjab" loading="lazy">
           <div class="project-card-overlay">
             <span class="project-tag">Institutional</span>
             <h3>Institutional Complex</h3>
@@ -205,7 +207,7 @@
         <div class="vision-top-header">
           <span class="kicker-teal">Rudra Infracon &amp; Designs</span>
           <h2 class="section-heading">Rudra Infracon &amp; Designs</h2>
-          <p class="vision-top-tags">Construction Services &middot; Turnkey Construction Solutions &middot; Building Contractors &middot; Architectural Design &middot; Structural Planning</p>
+          <p class="vision-top-tags">Construction Services &middot; Turnkey Construction Solutions &middot; Building Contractors &middot; Structural Planning</p>
         </div>
 
         <div class="vision-3col-grid">
@@ -241,10 +243,6 @@
             <div class="vision-hex-item">
               <div class="vision-hex-icon"><i class="fa-solid fa-helmet-safety" aria-hidden="true"></i></div>
               <span>Building Contractors</span>
-            </div>
-            <div class="vision-hex-item">
-              <div class="vision-hex-icon"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i></div>
-              <span>Architectural Design</span>
             </div>
             <div class="vision-hex-item">
               <div class="vision-hex-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></div>

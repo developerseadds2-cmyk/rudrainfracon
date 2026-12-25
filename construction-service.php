@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=11">
+  <link rel="stylesheet" href="assets/css/style.css?v=17">
 </head>
 <body>
 <?php include 'includes/header.php'; ?>
@@ -35,21 +35,21 @@
           <button type="button" class="btn btn-gold" data-open-enquiry>Request Estimate &rarr;</button>
         </div>
         <article class="feature-card">
-          <div class="feature-card-img"><img src="assets/images/editorial-service.jpg" alt="Structural RCC execution" loading="lazy"></div>
+          <div class="feature-card-img"><img src="assets/images/work/IMG_3774.JPG" alt="Structural RCC execution" loading="lazy"></div>
           <div class="feature-card-body">
             <h3>Structural &amp; Civil Execution</h3>
             <p>Precision excavation, foundation engineering, and RCC framing built to strict IS codes.</p>
           </div>
         </article>
         <article class="feature-card">
-          <div class="feature-card-img"><img src="assets/images/editorial-approach.jpg" alt="Turnkey project management" loading="lazy"></div>
+          <div class="feature-card-img"><img src="assets/images/work/IMG_3954.JPG" alt="Turnkey project management" loading="lazy"></div>
           <div class="feature-card-body">
             <h3>Turnkey Project Delivery</h3>
             <p>Clear cost schedules, certified material procurement, and proactive site supervision.</p>
           </div>
         </article>
         <article class="feature-card">
-          <div class="feature-card-img"><img src="assets/images/editorial-quality.jpg" alt="Architectural finishing" loading="lazy"></div>
+          <div class="feature-card-img"><img src="assets/images/work/IMG_5451.JPG" alt="Architectural finishing" loading="lazy"></div>
           <div class="feature-card-body">
             <h3>Architectural Finishing</h3>
             <p>High-grade facade glazing, stonework, waterproofing, and interior-ready handovers.</p>

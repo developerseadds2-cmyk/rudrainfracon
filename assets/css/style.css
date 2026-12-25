@@ -3,17 +3,17 @@
    ========================================================================== */
 
 :root {
-  --navy-950: #061520;
-  --navy-900: #0a2233;
-  --teal-900: #0c3d47;
-  --teal-800: #125461;
-  --gold-500: #e5b52b;
-  --gold-400: #f0c74d;
+  --navy-950: #143252;
+  --navy-900: #1d4670;
+  --teal-900: #2C639C;
+  --teal-800: #2C639C;
+  --gold-500: #FEBD59;
+  --gold-400: #ffc973;
   --white: #ffffff;
-  --offwhite: #f5f7f8;
-  --border: #e0e6ea;
-  --text-dark: #152530;
-  --text-muted: #526470;
+  --offwhite: #f5f8fc;
+  --border: #dce4ee;
+  --text-dark: #143252;
+  --text-muted: #4b6178;
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --container-max: 1600px;
@@ -880,8 +880,8 @@ button {
 /* 6. Trust Strip */
 .trust-strip {
   background:
-    linear-gradient(105deg, rgba(12, 61, 71, 0.9) 0%, rgba(10, 34, 51, 0.94) 100%),
-    url("../images/hero-slide-3.jpg") center / cover fixed no-repeat;
+    linear-gradient(105deg, rgba(44, 99, 156, 0.9) 0%, rgba(20, 50, 82, 0.94) 100%),
+    url("../images/work/IMG_6301.JPG") center / cover fixed no-repeat;
   color: var(--white);
   padding: 52px 0;
 }
@@ -1082,8 +1082,8 @@ button {
 /* 8. Pre-Footer CTA Band */
 .cta-band {
   background:
-    linear-gradient(90deg, rgba(10, 34, 51, 0.35) 0%, rgba(12, 61, 71, 0.96) 22%, rgba(10, 34, 51, 0.98) 100%),
-    url("../images/hero-slide-1.jpg") left center / 24% 100% no-repeat;
+    linear-gradient(90deg, rgba(20, 50, 82, 0.35) 0%, rgba(44, 99, 156, 0.96) 22%, rgba(20, 50, 82, 0.98) 100%),
+    url("../images/work/IMG_6296.JPG") left center / 24% 100% no-repeat;
   color: var(--white);
   padding: 40px 0;
   border-top: 2px solid var(--gold-500);
@@ -1634,8 +1634,8 @@ button {
 /* Internal Page Banner */
 .page-banner {
   background:
-    linear-gradient(105deg, rgba(6, 21, 32, 0.9) 0%, rgba(12, 61, 71, 0.88) 100%),
-    url("../images/hero-slide-1.jpg") center / cover no-repeat;
+    linear-gradient(105deg, rgba(20, 50, 82, 0.92) 0%, rgba(44, 99, 156, 0.88) 100%),
+    url("../images/work/IMG_6544.JPG") center / cover no-repeat;
   color: var(--white);
   padding: 56px 0;
   border-bottom: 3px solid var(--gold-500);
@@ -1646,8 +1646,8 @@ button {
 /* Internal Page Banner */
 .page-banner {
   background:
-    linear-gradient(105deg, rgba(6, 21, 32, 0.9) 0%, rgba(12, 61, 71, 0.88) 100%),
-    url("../images/hero-slide-1.jpg") center / cover no-repeat;
+    linear-gradient(105deg, rgba(20, 50, 82, 0.92) 0%, rgba(44, 99, 156, 0.88) 100%),
+    url("../images/work/IMG_6544.JPG") center / cover no-repeat;
   color: var(--white);
   padding: 56px 0;
   border-bottom: 3px solid var(--gold-500);
@@ -1772,3 +1772,46 @@ button {
   .vision-title { font-size: 1.35rem; line-height: 1.2; }
   .vision-title br { display: none; }
 }
+
+.nav-location { color: #ffffff; font-weight: 600; }
+
+/* Gallery Lightbox */
+.work-gallery-grid .project-card { cursor: pointer; }
+.lightbox-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  background: rgba(10, 25, 42, 0.92);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.lightbox-modal[hidden] { display: none; }
+.lightbox-img {
+  max-width: 90vw;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+  position: fixed;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+.lightbox-close { top: 20px; right: 24px; font-size: 1.6rem; }
+.lightbox-prev { left: 20px; top: 50%; transform: translateY(-50%); }
+.lightbox-next { right: 20px; top: 50%; transform: translateY(-50%); }
+.lightbox-close:hover, .lightbox-prev:hover, .lightbox-next:hover { background: var(--gold-500); color: var(--navy-950); }

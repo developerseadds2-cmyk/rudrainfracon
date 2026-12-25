@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=11">
+  <link rel="stylesheet" href="assets/css/style.css?v=17">
 </head>
 <body>
 <?php include 'includes/header.php'; ?>
@@ -35,21 +35,21 @@
           <button type="button" class="btn btn-gold" data-open-enquiry>Consult Our Team &rarr;</button>
         </div>
         <article class="feature-card">
-          <div class="feature-card-img"><img src="assets/images/editorial-approach.jpg" alt="Structural planning and blueprints" loading="lazy"></div>
+          <div class="feature-card-img"><img src="assets/images/work/IMG_5453.JPG" alt="Structural planning and blueprints" loading="lazy"></div>
           <div class="feature-card-body">
             <h3>Structural Planning</h3>
             <p>Thorough soil analysis, load calculations, and IS-code compliant structural drawings before work begins.</p>
           </div>
         </article>
         <article class="feature-card">
-          <div class="feature-card-img"><img src="assets/images/editorial-quality.jpg" alt="Certified material quality" loading="lazy"></div>
+          <div class="feature-card-img"><img src="assets/images/work/IMG_0737.JPG" alt="Certified material quality" loading="lazy"></div>
           <div class="feature-card-body">
             <h3>Certified Materials</h3>
             <p>We source tested steel, cement, and aggregates from approved manufacturers with zero compromise on grade.</p>
           </div>
         </article>
         <article class="feature-card">
-          <div class="feature-card-img"><img src="assets/images/editorial-service.jpg" alt="On-site supervision" loading="lazy"></div>
+          <div class="feature-card-img"><img src="assets/images/work/IMG_2938.JPG" alt="On-site supervision" loading="lazy"></div>
           <div class="feature-card-body">
             <h3>Site Supervision</h3>
             <p>Dedicated civil engineers oversee daily curing, formwork, reinforcement, and finishing milestones.</p>

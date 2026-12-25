@@ -14,7 +14,45 @@
     initMobileNav();
     initEnquiryModal();
     initBackToTop();
+    initLightbox();
   });
+
+  function initLightbox() {
+    var modal = document.getElementById("lightbox-modal");
+    var imgEl = document.getElementById("lightbox-img");
+    var images = Array.prototype.slice.call(document.querySelectorAll(".work-gallery-grid .project-card img"));
+    if (!modal || !imgEl || images.length === 0) return;
+
+    var current = 0;
+
+    function show(idx) {
+      current = (idx + images.length) % images.length;
+      imgEl.src = images[current].src;
+      imgEl.alt = images[current].alt || "Project image";
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+    }
+
+    function close() {
+      modal.hidden = true;
+      document.body.style.overflow = "";
+    }
+
+    images.forEach(function (img, idx) {
+      img.addEventListener("click", function () { show(idx); });
+    });
+
+    modal.querySelector(".lightbox-close").addEventListener("click", close);
+    modal.querySelector(".lightbox-prev").addEventListener("click", function () { show(current - 1); });
+    modal.querySelector(".lightbox-next").addEventListener("click", function () { show(current + 1); });
+    modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
+    document.addEventListener("keydown", function (e) {
+      if (modal.hidden) return;
+      if (e.key === "Escape") close();
+      if (e.key === "ArrowLeft") show(current - 1);
+      if (e.key === "ArrowRight") show(current + 1);
+    });
+  }
 
   function initBackToTop() {
     var btn = document.getElementById("back-to-top");
@@ -353,12 +391,12 @@
         var phone = form.querySelector("#enquiry-phone").value.trim();
         var message = form.querySelector("#enquiry-message").value.trim();
 
-        if (!name || !phone || !message) {
-          statusEl.textContent = "Please fill in your name, phone number, and project details.";
+        if (!phone || !message) {
+          statusEl.textContent = "Please fill in your phone number and project details.";
           return;
         }
 
-        statusEl.textContent = "Thank you, " + name + ". Your enquiry has been received. You can also reach us directly at 7986865095.";
+        statusEl.textContent = "Thank you" + (name ? ", " + name : "") + ". Your enquiry has been received. You can also reach us directly at 7986865095.";
         form.reset();
       });
     }

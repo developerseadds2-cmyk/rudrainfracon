@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=11">
+  <link rel="stylesheet" href="assets/css/style.css?v=17">
 </head>
 <body>
 <?php include 'includes/header.php'; ?>
@@ -29,7 +29,7 @@
         <div>
           <span class="kicker-teal">Reach Us</span>
           <h2 class="section-heading">Office &amp; Location</h2>
-          <p class="section-subtext">Visit our office in Ranjit Avenue, Amritsar or call us directly to discuss your construction project.</p>
+          <p class="section-subtext">Visit our office in Ranjit Avenue, Amritsar or call us directly to discuss your construction project across <strong>Amritsar, Jalandhar &amp; Ludhiana</strong>.</p>
 
           <ul style="display: flex; flex-direction: column; gap: 14px; margin-bottom: 24px; font-size: 0.95rem;">
             <li><i class="fa-solid fa-location-dot" style="color: var(--teal-800); width: 22px;" aria-hidden="true"></i> <strong>Address:</strong> Ranjit Avenue, Amritsar, Punjab</li>
@@ -63,7 +63,7 @@
           <h2 class="section-heading">Send Us a Message</h2>
           <p class="section-subtext">Share your project requirements and our engineering team will get back to you.</p>
           <form id="enquiry-form" class="enquiry-form" novalidate>
-            <div class="form-group"><label for="enquiry-name">Full Name</label><input type="text" id="enquiry-name" name="name" required placeholder="Your full name"></div>
+            <div class="form-group"><label for="enquiry-name">Full Name</label><input type="text" id="enquiry-name" name="name" placeholder="Your full name"></div>
             <div class="form-row">
               <div class="form-group"><label for="enquiry-phone">Phone Number</label><input type="tel" id="enquiry-phone" name="phone" required placeholder="e.g. 9876543210"></div>
               <div class="form-group"><label for="enquiry-location">Project Location</label><input type="text" id="enquiry-location" name="location" placeholder="e.g. Ranjit Avenue, Amritsar"></div>
